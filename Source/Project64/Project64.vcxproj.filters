@@ -219,12 +219,6 @@
     <ClCompile Include="UserInterface\Debugger\DebugMMU.cpp">
       <Filter>Source Files\User Interface Source\Debugger Source</Filter>
     </ClCompile>
-    <ClCompile Include="UserInterface\SupportEnterCode.cpp">
-      <Filter>Source Files\User Interface Source</Filter>
-    </ClCompile>
-    <ClCompile Include="UserInterface\SupportWindow.cpp">
-      <Filter>Source Files\User Interface Source</Filter>
-    </ClCompile>
     <ClCompile Include="UserInterface\WelcomeScreen.cpp">
       <Filter>Source Files\User Interface Source</Filter>
     </ClCompile>
